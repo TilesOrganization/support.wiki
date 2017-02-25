@@ -28,4 +28,6 @@ _This is how the output should look like:_
 ![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_03.png)
 If you see **android.permission.WRITE_SECURE_SETTINGS: granted=true** in the install permissions list, you are done.
 
-**Android documentation about Android Device Bridge (adb) is available [here] (https://developer.android.com/studio/command-line/adb.html)**
+**WRITE_SECURE_SETTINGS** permission documentation is available [here](https://developer.android.com/reference/android/Manifest.permission.html#WRITE_SECURE_SETTINGS)
+
+**Android Device Bridge (adb)** documentation is available [here] (https://developer.android.com/studio/command-line/adb.html)
