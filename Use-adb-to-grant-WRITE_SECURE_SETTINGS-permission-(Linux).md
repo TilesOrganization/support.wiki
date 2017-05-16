@@ -1,3 +1,5 @@
+Download the official package for your OS from the [Android Developer Web site](https://developer.android.com/studio/releases/platform-tools.html).
+
 Open a terminal session and follow 3 steps:
 
 **Check if the device is connected**  
