@@ -1,1 +1,1 @@
-[GooglePlay](https://play.google.com/store/apps/details?id=com.rascarlo.quick.settings.tiles)
+**Tiles** on [Google Play](https://play.google.com/store/apps/details?id=com.rascarlo.quick.settings.tiles)
