@@ -33,7 +33,7 @@ adb shell dumpsys package com.rascarlo.quick.settings.tiles
 ```
 If you see **android.permission.WRITE_SECURE_SETTINGS: granted=true** in the install permissions list, you are done.
 ___
-**SDK Platform Tools**  is available for Windows, mac and Linux [here] (https://developer.android.com/studio/releases/platform-tools.html)  
+**SDK Platform Tools**  is available for Windows, Mac and Linux [here] (https://developer.android.com/studio/releases/platform-tools.html)  
 
 **WRITE_SECURE_SETTINGS** permission documentation is available [here](https://developer.android.com/reference/android/Manifest.permission.html#WRITE_SECURE_SETTINGS)
 
