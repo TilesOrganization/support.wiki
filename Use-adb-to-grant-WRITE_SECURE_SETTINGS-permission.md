@@ -9,7 +9,8 @@ adb devices
 ```
 
 _This is how the output should look like:_
-![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_01.png)
+Linux!
+[](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_01_linux.png)
 
 **Grant WRITE_SECURE_SETTINGS permission**  
 Enter this command in a terminal session:
@@ -18,16 +19,14 @@ adb shell pm grant com.rascarlo.quick.settings.tiles android.permission.WRITE_SE
 ```
 
 _This is how the output should look like:_
-![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_02.png)
+Linux
+![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_02_linux.png)
 
 **Check granted and requested permissions**  
 Enter this command in a terminal session:
 ```
-adb shell dumpsys package com.rascarlo.quick.settings.tiles | grep permission
+adb shell dumpsys package com.rascarlo.quick.settings.tiles
 ```
-
-_This is how the output should look like:_
-![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_03.png)
 If you see **android.permission.WRITE_SECURE_SETTINGS: granted=true** in the install permissions list, you are done.
 
 **SDK Platform Tools**  is available for Windows, mac and Linux [here] (https://developer.android.com/studio/releases/platform-tools.html)  
