@@ -1,7 +1,7 @@
-# Privacy Policy of Tiles
+# Tiles' Privacy Policy
 
 ## BIND_DEVICE_ADMIN permission
-Required to use the lock tile to lock the device using the Android Device Administration API. (https://developer.android.com/guide/topics/admin/device-admin.html)
+Required to use the lock tile to lock the device by using the Android Device Administration API. (https://developer.android.com/guide/topics/admin/device-admin.html)
 
 android:permission="android.permission.BIND_DEVICE_ADMIN" (https://developer.android.com/reference/android/Manifest.permission.html#BIND_DEVICE_ADMIN)
 
