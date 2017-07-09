@@ -4,7 +4,7 @@ Following steps can vary according to the custom implementation of the manufactu
 
 ___
 
-### To enable the **ambient display** tile, please follow the below steps:
+### How to enable the **ambient display** tile
 * Close Tiles.
 * Open display settings.
 * Enable or disable ambient display.
@@ -13,7 +13,7 @@ Open Tiles again and find the new ambient display tile.
 
 ___
 
-### To enable the **monochromacy** tile, please follow the below steps:
+### How to enable the **monochromacy** tile
 * Close Tiles.
 * Enable developer options.
 * Scroll down to _Hardware accelerated rendering_ section.
