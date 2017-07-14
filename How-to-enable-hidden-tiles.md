@@ -1,6 +1,6 @@
 Some tiles are hidden in order to be exposed only on supported devices. 
 To be sure that such features are available on the device, few steps need to be executed to enable the tiles.
-Following steps can vary according to the custom implementation of the manufacturer of the device. 
+Following steps can vary according to the custom implementation of the manufacturer of the device.
 
 ___
 
@@ -8,6 +8,8 @@ ___
 * Close Tiles.
 * Open display settings.
 * Enable or disable ambient display.
+
+_If such setting can't be found, ambient display is not supported._
 
 Open Tiles again and find the new ambient display tile.
 
@@ -21,5 +23,7 @@ ___
 * Select monochromacy.
 * Tap simulate color space again.
 * Disable monochromacy.
+
+_If such setting can't be found, ambient display is not supported._
 
 Open Tiles again and find the new monochromacy tile.
