@@ -24,6 +24,6 @@ ___
 * Tap simulate color space again.
 * Disable monochromacy.
 
-_If such setting can't be found, ambient display is not supported._
+_If such setting can't be found, monochromacy is not supported._
 
 Open Tiles again and find the new monochromacy tile.
