@@ -1,6 +1,8 @@
-Some tiles are hidden in order to be exposed only on supported devices. 
+Some tiles are hidden in order to be exposed only on supported devices.
+
 To be sure that such features are available on the device, few steps need to be executed to enable the tiles.
-Following steps can vary according to the custom implementation of the manufacturer of the device.
+
+**Following steps can vary according to the custom implementation of the manufacturer of the device.**
 
 ___
 
