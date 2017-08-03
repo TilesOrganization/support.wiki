@@ -117,94 +117,9 @@ Device only mode estimates the location of the device using GPS only. It doesn't
 ## Lock Tile
 Securely lock the device. If a screen lock (password, PIN, pattern, …) is set, please follow the provided unlocking procedure to unlock the device. Device administrator must be activated.
     
-<string name="description_maps_tile">
-Launch Google\'s proprietary Maps app, if installed, showing the current location of the device. This tile makes use of the Google Awareness API.\nLocation permission is required to use this tile.</string>
-    
-<string name="description_media_volume_tile">
-Change the mute state of the volume of audio streams for multimedia playback.</string>
-    
-<string name="description_monochromacy_tile">
-Simulate monochromacy (black &amp; white) color space.\nWrite secure settings permission is required to use this tile.</string>
-    
-<string name="description_multi_window_tile">
-Android Nougat adds support to display more than one app at the same time: two apps can run side-by-side or one above the other in split-screen mode. The accessibility service must be enabled.</string>
-    
-<string name="description_nfc_tile">
-Turn NFC on or off, or open NFC settings.\nWrite secure settings permission is required to change NFC state.</string>
-    
-<string name="description_orientation_lock_tile">
-Lock the orientation of the device: 0\u00B0, 90\u00B0, 180\u00B0, 270\u00B0. To change and lock orientation, the tile needs to turn auto-rotate off.\nModify system settings permission is required to use this tile.</string>
-    
-<string name="description_power_tile">
-Show a dialog to power off, reboot, reboot recovery, reboot bootloader. To show the system power dialog, the accessibility service must be enabled.</string>
-    
-<string name="description_power_dialog_accessibility_tile">
-Show the Android system power dialog to power off or restart the device. The accessibility service must be enabled.</string>
-    
-<string name="description_recents_screen_tile">
-Show the recents screen, a system-level UI that lists recently accessed activities and tasks. The accessibility service must be enabled.</string>
-    
-<string name="description_reminder_tile">
-Quickly add a reminder to be shown as a persistent notification. Edit or delete the reminder by tapping the notification.</string>
-    
-<string name="description_ringer_mode_tile">
-Set the ringer mode of the device: normal, vibrate or Do Not Disturb. Do Not Disturb access is required to use this tile.</string>
-    
-<string name="description_screen_on_tile">
-Keep the device awake overriding the sleep timeout setting. To let the device go back to sleep, stop the service or turn the screen off.</string>
-    
-<string name="description_screenshot_tile">
-Take a screenshot of the device.\nWrite external storage permission is required to use this tile.</string>
-    
-<string name="description_settings_shortcut_tile">
-Open Android\'s hidden or hard-to-find settings.</string>
-    
-<string name="description_shortcuts_tile">
-Choose and set shortcuts to perform specific actions within any application that implements such feature.\nPhone call permission is required to perform direct dial shortcuts.</string>
-    
-<string name="description_sleep_tile">
-Put the device to sleep.</string>
-    
-<string name="description_sleep_time_tile">
-Take a look at the time the device has spent sleeping, with details about the capacity of the battery and the charging state.</string>
-    
-<string name="description_sleep_timeout_tile">
-Change how long it takes for the device to go to sleep when inactive.
 
-Modify system settings is required to use this tile.</string>
     
-<string name="description_street_view_tile">Launch Google\'s proprietary Street View app, if installed, showing the current location of the device. This tile makes use of the Google Awareness API.
-
-Location permission is required to use this tile.</string>
-    
-<string name="description_sync_tile">Turn sync on or off, or open sync settings.
-    
-<string name="description_text_tile">
-Open a dialog to write anything, to copy, to share, or to save with third-party apps that can receive the Android default broadcast to share text.
-    
-<string name="description_timer_tile">
-Start a countdown timer. The action is compatible with third-party apps that can receive the Android default broadcast to start a countdown timer.
-    
-<string name="description_touch_sounds_tile">
-Turn touch sounds on or off.
-
-Modify system settings permissions required to use this tile.</string>
-    
-<string name="description_usb_debugging_tile">Turn debug mode when USB is connected on or off.
-
-Write secure settings permission is required to use this tile.</string>
-    
-<string name="description_vibrate_for_calls_tile">
-Turn vibrations for incoming calls on or off.
-
-Modify system settings permission is required to use this tile.</string>
-    
-<string name="description_vibrate_on_tap_tile">
-Turn vibrations for taps on or off.
-
-Modify system settings permission is required to use this tile.</string>
-    
-Voice Tile
+## Voice Tile
 Use voice actions to control the device or perform supported actions.
     
 ## Volumes Tile
