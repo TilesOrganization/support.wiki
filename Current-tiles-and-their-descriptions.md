@@ -24,7 +24,9 @@ Create a list of applications to be displayed in a dialog.
 Five single application tiles are also available.
     
 ## Awake While Plugged In Tile
-Device will never go to sleep as long as it's plugged into a power source. Write secure settings permission is required to use this tile.
+Device will never go to sleep as long as it's plugged into a power source. 
+
+`Write secure settings` permission is required to use this tile.
     
 ## Battery Saver Tile
 Turn battery saver on and off. While battery saver is on, performance is reduced and location services and background data are turned off.
@@ -36,10 +38,11 @@ Turn bluetooth on or off, or open bluetooth settings.
     
 ## Description Brightness Tile
 Set three different levels (high, medium, & low) of brightness to cycle through.
-Modify system settings permission is required to use this tile.
+
+`Modify system settings` permission is required to use this tile.
     
 ## Calculator Tile
-Launch Google's proprietary Calculator app, if installed.</string>
+Launch Google's proprietary Calculator app, if installed.
     
 ## Calendar Tile
 Show calendar's events or add a new one. The action is compatible with third-party apps that can receive the Android default broadcast to show and add calendar events.
@@ -47,7 +50,7 @@ Show calendar's events or add a new one. The action is compatible with third-par
 ## Call Tile
 Choose a contact's number to quickly dial or launch the phone app. The action is compatible with third-party apps that can receive the Android default broadcast to initiate a phone call.
 
-Phone call permission is required to initiate a phone call directly from the tile without going through the dialer user interface.</string>
+Phone call permission is required to initiate a phone call directly from the tile without going through the dialer user interface.
     
 ## Camera Tile
 Launch the camera app in photo or video mode. The action is compatible with third-party apps that can receive the Android default broadcast to launch the camera in photo and video mode.</string>
@@ -55,7 +58,7 @@ Launch the camera app in photo or video mode. The action is compatible with thir
 ## Cellular Data Tile
 Turn cellular data on or off, or open cellular network settings.
 
-Write secure settings permission is required to use this tile.
+`Write secure settings` permission is required to use this tile.
     
 ## Clipboard Tile
 View the content of the latest clipping, to copy, to share, or to save with third-party apps that can receive the Android default broadcast to share text.
@@ -71,7 +74,7 @@ Turn data roaming on or off.
 ## Demo Mode Tile
 Enter Android Demo mode. Demo mode allows the device to force the status bar into a fixed state, useful for taking screenshots with a consistent status bar state, or with testing different status icon permutations.
 
-`Write secure settings` permission and dump permission are required to use this tile.
+`Write secure settings` permission and `dump` permission are required to use this tile.
     
 ## Density Tile
 Change the density of the screen.
@@ -160,7 +163,9 @@ Show the recents screen, a system-level UI that lists recently accessed activiti
 Quickly add a reminder to be shown as a persistent notification. Edit or delete the reminder by tapping the notification.
     
 ## Ringer Mode Tile
-Set the ringer mode of the device: normal, vibrate or Do Not Disturb. Do Not Disturb access is required to use this tile.
+Set the ringer mode of the device: normal, vibrate or Do Not Disturb. 
+
+Do Not Disturb access is required to use this tile.
     
 ## Screen On Tile
 Keep the device awake overriding the sleep timeout setting. To let the device go back to sleep, stop the service or turn the screen off.
@@ -173,10 +178,10 @@ Take a screenshot of the device.
 ## Settings Shortcuts Tile
 Open Android's hidden or hard-to-find settings.
     
-<string name="description_shortcuts_tile">
+## Shortcuts Tile
 Choose and set shortcuts to perform specific actions within any application that implements such feature.
 
-Phone call permission is required to perform direct dial shortcuts.</string>
+Phone call permission is required to perform direct dial shortcuts.
     
 ## Sleep Tile
 Put the device to sleep.
@@ -208,7 +213,7 @@ Turn touch sounds on or off.
 
 `Modify system settings` permissions required to use this tile.</string>
     
-USB Debugging Tile
+## USB Debugging Tile
 Turn debug mode when USB is connected on or off.
 
 `Write secure settings` permission is required to use this tile.</string>
@@ -227,7 +232,9 @@ Turn vibrations for taps on or off.
 Use voice actions to control the device or perform supported actions.
     
 ## Volumes Tile
-Control the volume streams of the device: alarm, media, ring and call (on voice capable devices). Do Not Disturb access is required to use this tile.
+Control the volume streams of the device: alarm, media, ring and call (on voice capable devices). 
+
+Do Not Disturb access is required to use this tile.
     
 ## VPN Tile
 Show settings to allow configuration of VPN.
