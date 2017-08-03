@@ -1,7 +1,9 @@
+`As of August 2nd, 2017, this is based off of the English tiles description strings file that was last updated 23 days ago.`
+
 ## Adaptive Brightness Tile
 Automatically change the brightness of the screen to the light around you, when enabled. The brightness level can still be adjusted while adaptive brightness is on.
 
-Modify system settings permission is required to use this tile.
+`Modify system settings` permission is required to use this tile.
 
 ## Alarm Tile
 Display current alarms or set a new one. The tile shows next alarm, if any is set. The action is compatible with third-party apps that can receive the Android default broadcast to show and edit alarms.
@@ -9,29 +11,38 @@ Display current alarms or set a new one. The tile shows next alarm, if any is se
 ## Ambient Display Tile
 Set the device to show lock screen content when a notification comes.
 
-Write secure settings permission is required to use this tile.
+`Write secure settings` permission is required to use this tile.
 
 ## Animations Tile
 Set the scale of animations for animator, transition, and window.
 
-Write secure settings permission is required to use this tile.</string>
+`Write secure settings` permission is required to use this tile.
     
-<string name="description_application_tile">
+## Application Tile
 Create a list of applications to be displayed in a dialog.
 
-\nFive single application tiles are also available.</string>
+Five single application tiles are also available.
     
-<string name="description_awake_while_plugged_in_tile">Device will never go to sleep as long as it's plugged into a power source. Write secure settings permission is required to use this tile.</string>
+## Awake While Plugged In Tile
+Device will never go to sleep as long as it's plugged into a power source. Write secure settings permission is required to use this tile.
     
-<string name="description_battery_saver_tile">Turn battery saver on and off. While battery saver is on, performance is reduced and location services and background data are turned off.\nWrite secure settings permission is required to use this tile.</string>
+## Battery Saver Tile
+Turn battery saver on and off. While battery saver is on, performance is reduced and location services and background data are turned off.
+
+`Write secure settings` permission is required to use this tile.
     
-<string name="description_bluetooth_tile">Turn bluetooth on or off, or open bluetooth settings.</string>
+## Bluetooth Tile
+Turn bluetooth on or off, or open bluetooth settings.
     
-<string name="description_brightness_tile">Set three different levels (high, medium &amp; low) of brightness to cycle through.\nModify system settings permission is required to use this tile.</string>
+## Description Brightness Tile
+Set three different levels (high, medium, & low) of brightness to cycle through.
+Modify system settings permission is required to use this tile.
     
-<string name="description_calculator_tile">Launch Google\'s proprietary Calculator app, if installed.</string>
+## Calculator Tile
+Launch Google's proprietary Calculator app, if installed.</string>
     
-<string name="description_calendar_tile">Show calendar\'s events or add a new one. The action is compatible with third-party apps that can receive the Android default broadcast to show and add calendar events.</string>
+<string name="description_calendar_tile">
+Show calendar's events or add a new one. The action is compatible with third-party apps that can receive the Android default broadcast to show and add calendar events.
     
 <string name="description_call_tile">Choose a contact\'s number to quickly dial or launch the phone app. The action is compatible with third-party apps that can receive the Android default broadcast to initiate a phone call.\nPhone call permission is required to initiate a phone call directly from the tile without going through the dialer user interface.</string>
     
