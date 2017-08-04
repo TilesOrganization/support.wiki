@@ -50,7 +50,7 @@ Show calendar's events or add a new one. The action is compatible with third-par
 ## Call Tile
 Choose a contact's number to quickly dial or launch the phone app. The action is compatible with third-party apps that can receive the Android default broadcast to initiate a phone call.
 
-Phone call permission is required to initiate a phone call directly from the tile without going through the dialer user interface.
+`Phone call` permission is required to initiate a phone call directly from the tile without going through the dialer user interface.
     
 ## Camera Tile
 Launch the camera app in photo or video mode. The action is compatible with third-party apps that can receive the Android default broadcast to launch the camera in photo and video mode.</string>
@@ -123,7 +123,7 @@ Securely lock the device. If a screen lock (password, PIN, pattern, …) is set,
 ## Maps Tile
 Launch Google's proprietary Maps app, if installed, showing the current location of the device. This tile makes use of the Google Awareness API.
 
-Location permission is required to use this tile.
+`Location` permission is required to use this tile.
 
 ## Media Volume Tile
 Change the mute state of the volume of audio streams for multimedia playback.
@@ -148,13 +148,10 @@ Lock the orientation of the device: 0°, 90°, 180°, 270°. To change and lock 
     
 ## Power Tile
 Show a dialog to power off, reboot, reboot recovery, reboot bootloader. 
-
 To show the system power dialog, the accessibility service must be enabled.
     
 ## Power Dialog Accessibility Tile
-Show the Android system power dialog to power off or restart the device. 
-
-The accessibility service must be enabled.
+Show the Android system power dialog to power off or restart the device. The accessibility service must be enabled.
     
 ## Recents Screen Tile
 Show the recents screen, a system-level UI that lists recently accessed activities and tasks. The accessibility service must be enabled.
@@ -165,7 +162,7 @@ Quickly add a reminder to be shown as a persistent notification. Edit or delete 
 ## Ringer Mode Tile
 Set the ringer mode of the device: normal, vibrate or Do Not Disturb. 
 
-Do Not Disturb access is required to use this tile.
+`Do Not Disturb access` is required to use this tile.
     
 ## Screen On Tile
 Keep the device awake overriding the sleep timeout setting. To let the device go back to sleep, stop the service or turn the screen off.
@@ -181,7 +178,7 @@ Open Android's hidden or hard-to-find settings.
 ## Shortcuts Tile
 Choose and set shortcuts to perform specific actions within any application that implements such feature.
 
-Phone call permission is required to perform direct dial shortcuts.
+`Phone call` permission is required to perform direct dial shortcuts.
     
 ## Sleep Tile
 Put the device to sleep.
@@ -197,7 +194,7 @@ Change how long it takes for the device to go to sleep when inactive.
 ## Street View Tile
 Launch Google's proprietary Street View app, if installed, showing the current location of the device. This tile makes use of the Google Awareness API.
 
-Location permission is required to use this tile.
+`Location` permission is required to use this tile.
     
 ## Sync Tile
 Turn sync on or off, or open sync settings.
@@ -234,17 +231,15 @@ Use voice actions to control the device or perform supported actions.
 ## Volumes Tile
 Control the volume streams of the device: alarm, media, ring and call (on voice capable devices). 
 
-Do Not Disturb access is required to use this tile.
+`Do Not Disturb access` is required to use this tile.
     
 ## VPN Tile
 Show settings to allow configuration of VPN.
     
 ## Weather Tile
-
 Open a dialog with the current weather conditions, temperature, feels like, humidity and dew point. This tile makes use of the Google Awareness API.
 
-Location permission is required to use this tile.
+`Location` permission is required to use this tile.
     
 ## Web Search Tile
-
 Start a web search. The action is compatible with third-party apps that can receive the Android default broadcast to initiate a web search.
