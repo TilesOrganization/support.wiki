@@ -8,8 +8,9 @@ ___
 
 ### How to enable the **ambient display** tile
 * Close Tiles.
-* Open display settings.
-* Enable or disable ambient display.
+* Open display settings or use the built-in android settings search.
+* Toggle twice ambient display (if **on** turn it off/on, if **off** turn it on/off).
+Such action is required to be sure that the setting is properly written and stored in the android frameworks settings provider.
 
 _If such setting can't be found, ambient display is not supported._
 
@@ -20,11 +21,12 @@ ___
 ### How to enable the **monochromacy** tile
 * Close Tiles.
 * Enable developer options.
-* Scroll down to _Hardware accelerated rendering_ section.
+* Scroll down to _Hardware accelerated rendering_ section or use the built-in android settings search..
 * Tap simulate color space.
 * Select monochromacy.
 * Tap simulate color space again.
 * Disable monochromacy.
+Such action is required to be sure that the setting is properly written and stored in the android frameworks settings provider.
 
 _If such setting can't be found, monochromacy is not supported._
 
