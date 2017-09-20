@@ -231,9 +231,9 @@ Turn touch sounds on or off.
 
 `Modify system settings` permissions required to use this tile.
 
-## Uptime Tile
+## Up time Tile
 
-Show a persistent notification with the up time of the device. The label of the tile displays the uptime of the device when the notification is active.
+Show a persistent notification with the up time of the device. The label of the tile displays the up time of the device when the notification is active.
     
 ## USB Debugging Tile
 Turn debug mode when USB is connected on or off.
