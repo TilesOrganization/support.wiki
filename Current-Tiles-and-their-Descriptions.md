@@ -27,6 +27,8 @@ Five single application tiles are also available.
 Device will never go to sleep as long as it's plugged into a power source. 
 
 `Write secure settings` permission is required to use this tile.
+
++    <string name="description_battery_details_tile">Show a persistent notification with details about the battery of the device: percentage, charging and discharging state, health, temperature, voltage and technology. The label and the icon of the tile display the percentage of the battery when the notification is active.</string>
     
 ## Battery Saver Tile
 Turn battery saver on and off. While battery saver is on, performance is reduced and location services and background data are turned off.
@@ -36,11 +38,13 @@ Turn battery saver on and off. While battery saver is on, performance is reduced
 ## Bluetooth Tile
 Turn bluetooth on or off, or open bluetooth settings.
     
-## Description Brightness Tile
+## Brightness Tile
 Set three different levels (high, medium, & low) of brightness to cycle through.
 
 `Modify system settings` permission is required to use this tile.
-    
+   
++    <string name="description_caffeine_tile">Keep the device awake overriding the sleep timeout setting. To let the device go back to sleep, stop the service or turn the screen off.</string>
+ 
 ## Calculator Tile
 Launch Google's proprietary Calculator app, if installed.
     
@@ -55,8 +59,7 @@ Choose a contact's number to quickly dial or launch the phone app. The action is
 ## Camera Tile
 Launch the camera app in photo or video mode. The action is compatible with third-party apps that can receive the Android default broadcast to launch the camera in photo and video mode.</string>
     
-## Cellular Data Tile
-Turn cellular data on or off, or open cellular network settings.
++    <string name="description_cellular_data_tile">Open mobile network settings or data usage settings, if available. On devices with super user privileges turn cellular data on or off.</string>
 
 `Write secure settings` permission is required to use this tile.
     
@@ -82,9 +85,6 @@ Change the density of the screen.
 ## Email Tile
 Choose a contact to quickly email or launch the email app. The action is compatible with third-party apps that can receive the Android default broadcast to compose and send emails.
     
-## Files Tile
-Launch Android's built-in file manager to explore the storage of the device.
-    
 ## Font Size Tile
 Change the font size the device shows.
 
@@ -102,7 +102,12 @@ Hide the status bar, the navigation bar or both for a truly full screen interfac
     
 ## Input Method Tile
 Show input method picker or open input method settings.
-    
+
+## Invert Colors Tile 
+Simulate colors inversion.
+
+`Write secure settings` permission is required to use this tile.
+
 ## Keep Tile
 Open a dialog to add a new note in Google's proprietary Keep app, if installed.
     
@@ -120,13 +125,14 @@ Device only mode estimates the location of the device using GPS only. It doesn't
 ## Lock Tile
 Securely lock the device. If a screen lock (password, PIN, pattern, …) is set, please follow the provided unlocking procedure to unlock the device. Device administrator must be activated.
     
-## Maps Tile
-Launch Google's proprietary Maps app, if installed, showing the current location of the device. This tile makes use of the Google Awareness API.
++    <string name="description_maps_tile">Launch any maps application, if installed, showing the current location of the device. The action is compatible with third-party apps that can receive the Android default broadcast to decode geolocation parameters. This tile makes use of the Google Awareness API.
 
 `Location` permission is required to use this tile.
 
 ## Media Volume Tile
 Change the mute state of the volume of audio streams for multimedia playback.
+
++    <string name="description_mono_audio_tile">Combine channels when playing audio.</string>
     
 ## Monochromacy Tile
 Simulate monochromacy (black & white) color space.
@@ -140,6 +146,9 @@ Android Nougat adds support to display more than one app at the same time: two a
 Turn NFC on or off, or open NFC settings.
 
 `Write secure settings` permission is required to change NFC state.
+
++    <string name="description_notification_light_tile">Turn notification light on or off.</string>
+
     
 ## Orientation Lock Tile
 Lock the orientation of the device: 0°, 90°, 180°, 270°. To change and lock orientation, the tile needs to turn auto-rotate off.
@@ -163,9 +172,6 @@ Quickly add a reminder to be shown as a persistent notification. Edit or delete 
 Set the ringer mode of the device: normal, vibrate or Do Not Disturb. 
 
 `Do Not Disturb access` is required to use this tile.
-    
-## Screen On Tile
-Keep the device awake overriding the sleep timeout setting. To let the device go back to sleep, stop the service or turn the screen off.
     
 ## Screenshot Tile
 Take a screenshot of the device. 
@@ -191,6 +197,8 @@ Change how long it takes for the device to go to sleep when inactive.
 
 `Modify system settings` is required to use this tile. 
 
++    <string name="description_storage_tile">Open storage settings or launch Android\'s built-in file manager to explore the storage of the device.</string>
+
 ## Street View Tile
 Launch Google's proprietary Street View app, if installed, showing the current location of the device. This tile makes use of the Google Awareness API.
 
@@ -209,6 +217,8 @@ Start a countdown timer. The action is compatible with third-party apps that can
 Turn touch sounds on or off.
 
 `Modify system settings` permissions required to use this tile.</string>
+
++    <string name="description_up_time_tile">Show a persistent notification with the up time of the device. The label of the tile displays the up time of the device when the notification is active.</string>
     
 ## USB Debugging Tile
 Turn debug mode when USB is connected on or off.
