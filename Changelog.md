@@ -13,7 +13,7 @@ _September 27 2017_
 * Add Stopwatch tile.
 * Add Up time tile.
 * Application tile: remove logic to draw application icon, use tile icon (avoid geometrical anonymous opaque icons due to android guidelines).
-* Cellular data tile: only allow devices with superuser priviliges to change cellular data tile.
+* Cellular data tile: only allow devices with superuser privileges to change cellular data tile.
 * Cellular data tile: add action to open data usage.
 * Density: tile: allow custom density.
 * Files tile is now storage tile.
@@ -36,6 +36,6 @@ _September 27 2017_
 
 
 ***
-[*] ADB setup or superuser priviliges.
+[*] ADB setup or superuser privileges.
 
-[**] superuser priviliges.
+[**] superuser privileges.
