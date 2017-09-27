@@ -18,6 +18,17 @@ Open Tiles again and find the new ambient display tile.
 
 ___
 
+### How to enable the **mono audio** tile
+* Close Tiles.
+* Open accessibility settings or use the built-in android settings search.
+* Scroll down to _Audio & on-screen text_.
+* Toggle twice mono audio (if **on** turn it off/on, if **off** turn it on/off).
+Such action is required to be sure that the setting is properly written and stored in the android frameworks settings provider.
+
+_If such setting can't be found, mono audio is not supported._
+
+Open Tiles again and find the new mono audio tile.___
+
 ### How to enable the **monochromacy** tile
 * Close Tiles.
 * Enable developer options.
@@ -31,3 +42,15 @@ Such action is required to be sure that the setting is properly written and stor
 _If such setting can't be found, monochromacy is not supported._
 
 Open Tiles again and find the new monochromacy tile.
+
+___
+
+### How to enable the **notification light** tile
+* Close Tiles.
+* Open display settings or use the built-in android settings search.
+* Toggle twice pulse notification light (if **on** turn it off/on, if **off** turn it on/off).
+Such action is required to be sure that the setting is properly written and stored in the android frameworks settings provider.
+
+_If such setting can't be found, notification light is not supported._
+
+Open Tiles again and find the new notification light tile.
