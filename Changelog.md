@@ -6,7 +6,7 @@ _September 27 2017_
 * UI/UX partial rewrite.
 * Add Activity tile (up to 5 tiles).
 * Add Battery details tile.
-* Add Invert color tile [*].
+* Add Invert colors tile [*].
 * Add Memory tile.
 * Add Mono audio tile [**].
 * Add Notification light tile [**].
