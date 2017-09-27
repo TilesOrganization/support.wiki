@@ -6,10 +6,10 @@ _September 27 2017_
 * UI/UX partial rewrite.
 * Add Activity tile (up to 5 tiles).
 * Add Battery details tile.
-* Add Invert color tile [*****].
+* Add Invert color tile [*].
 * Add Memory tile.
-* Add Mono audio tile [******].
-* Add Notification light tile [******].
+* Add Mono audio tile [**].
+* Add Notification light tile [**].
 * Add Stopwatch tile.
 * Add Up time tile.
 * Application tile: remove logic to draw application icon, use tile icon (avoid geometrical anonymous opaque icons due to android guidelines).
@@ -33,5 +33,5 @@ _September 27 2017_
 * Update support libraries.
 * Update awareness library.
 
-[*****] ADB setup or superuser priviliges.
-[******] superuser priviliges.
+[*] ADB setup or superuser priviliges.
+[**] superuser priviliges.
