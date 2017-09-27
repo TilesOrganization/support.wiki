@@ -34,6 +34,7 @@ To correclty apply all the new changes, please be sure to enter again the settin
 * Add adaptive icons.
 * Update support libraries.
 * Update awareness library.
+* Fix Telegram link (come and check it out!).
 
 
 
