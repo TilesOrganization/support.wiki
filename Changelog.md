@@ -33,5 +33,9 @@ _September 27 2017_
 * Update support libraries.
 * Update awareness library.
 
+
+
+***
 [*] ADB setup or superuser priviliges.
+
 [**] superuser priviliges.
