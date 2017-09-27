@@ -1,7 +1,7 @@
 # Release 2.0 
 _September 27 2017_
 
-To correclty apply all the new changes, please be sure to enter again the settings layout of any active tile and review all settings. Since some tiles have drastically changed, please be sure to enter again the android frameworks quick settings editing layout to let the system correctly detect and apply the modified components. Thanks for understanding.
+To correctly apply all the new changes, please be sure to enter again the settings layout of any active tile and review all settings. Since some tiles have drastically changed, please be sure to enter again the android frameworks quick settings editing layout to let the system correctly detect and apply the modified components. Thanks for understanding.
 
 * Target API 26 Android Oreo.
 * Major perfomance and stability fixes.
@@ -17,7 +17,7 @@ To correclty apply all the new changes, please be sure to enter again the settin
 * Application tile: remove logic to draw application icon, use tile icon (avoid geometrical anonymous opaque icons due to android guidelines).
 * Cellular data tile: only allow devices with superuser privileges to change cellular data tile.
 * Cellular data tile: add action to open data usage.
-* Density: tile: allow custom density.
+* Density tile: allow custom density.
 * Files tile is now storage tile.
 * Maps tile: allow any maps application to process the broadcasted action.
 * Media volume tile: display media volume percentage as tile label.
