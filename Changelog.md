@@ -8,6 +8,7 @@ _September 27 2017_
 * UI/UX partial rewrite.
 * Add Activity tile (up to 5 tiles).
 * Add Battery details tile.
+* Add Counter tile.
 * Add Invert colors tile [*].
 * Add Memory tile.
 * Add Mono audio tile [**].
@@ -25,6 +26,7 @@ _September 27 2017_
 * Screen on tile is now Caffeine tile.
 * Shortcut tile: remove logic to draw application icon, use tile icon (avoid geometrical anonymous opaque icons due to android guidelines).
 * Timer tile: add option to start or open timer.
+* Volumes tile: add option to open volume panel.
 * Remove sleep time tile.
 * Add scheduled restart of tiles.
 * Remove day night theme.
