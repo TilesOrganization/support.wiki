@@ -18,6 +18,17 @@ Open Tiles again and find the new ambient display tile.
 
 ___
 
+### How to enable the **invert colors** tile
+* Close Tiles.
+* Open accessibility settings or use the built-in android settings search.
+* Scroll down to _Experimental_.
+* Toggle twice color inversion (if **on** turn it off/on, if **off** turn it on/off).
+Such action is required to be sure that the setting is properly written and stored in the android frameworks settings provider.
+
+_If such setting can't be found, mono audio is not supported._
+
+Open Tiles again and find the new mono audio tile.______
+
 ### How to enable the **mono audio** tile
 * Close Tiles.
 * Open accessibility settings or use the built-in android settings search.
