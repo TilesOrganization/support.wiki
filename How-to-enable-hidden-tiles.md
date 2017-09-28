@@ -25,9 +25,9 @@ ___
 * Toggle twice color inversion (if **on** turn it off/on, if **off** turn it on/off).
 Such action is required to be sure that the setting is properly written and stored in the android frameworks settings provider.
 
-_If such setting can't be found, mono audio is not supported._
+_If such setting can't be found, invert colors is not supported._
 
-Open Tiles again and find the new mono audio tile.______
+Open Tiles again and find the new invert colors tile.______
 
 ### How to enable the **mono audio** tile
 * Close Tiles.
