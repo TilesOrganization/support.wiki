@@ -27,7 +27,9 @@ Such action is required to be sure that the setting is properly written and stor
 
 _If such setting can't be found, invert colors is not supported._
 
-Open Tiles again and find the new invert colors tile.______
+Open Tiles again and find the new invert colors tile.
+
+______
 
 ### How to enable the **mono audio** tile
 * Close Tiles.
@@ -38,7 +40,9 @@ Such action is required to be sure that the setting is properly written and stor
 
 _If such setting can't be found, mono audio is not supported._
 
-Open Tiles again and find the new mono audio tile.___
+Open Tiles again and find the new mono audio tile.
+
+___
 
 ### How to enable the **monochromacy** tile
 * Close Tiles.
