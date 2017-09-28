@@ -1,7 +1,7 @@
 # Release 2.0 
 _September 27 2017_
 
-To correctly apply all the new changes, please be sure to enter again the settings layout of any active tile and review all settings. Since some tiles have drastically changed, please be sure to enter again the android frameworks quick settings editing layout to let the system correctly detect and apply the modified components. Thanks for understanding.
+**To correctly apply all the new changes, please be sure to enter again the settings layout of any active tile and review all settings. Since some tiles have drastically changed, please be sure to enter again the android frameworks quick settings editing layout to let the system correctly detect and apply the modified components. Thanks for understanding.**
 
 * Target API 26 Android Oreo.
 * Major perfomance and stability fixes.
