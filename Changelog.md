@@ -1,5 +1,12 @@
-# Release 2.0 
-_September 27 2017_
+# **Version Name 2.0.1**
+Version Code 36 - _September 28 2017_
+* Add Counter tile.
+* Volumes tile: add option to open volume panel.
+
+***
+
+# **Version Name 2.0**
+Version code 35 - _September 27 2017_
 
 **To correctly apply all the new changes, please be sure to enter again the settings layout of any active tile and review all settings. Since some tiles have drastically changed, please be sure to enter again the android frameworks quick settings editing layout to let the system correctly detect and apply the modified components. Thanks for understanding.**
 
@@ -8,7 +15,6 @@ _September 27 2017_
 * UI/UX partial rewrite.
 * Add Activity tile (up to 5 tiles).
 * Add Battery details tile.
-* Add Counter tile.
 * Add Invert colors tile [*].
 * Add Memory tile.
 * Add Mono audio tile [**].
@@ -26,7 +32,6 @@ _September 27 2017_
 * Screen on tile is now Caffeine tile.
 * Shortcut tile: remove logic to draw application icon, use tile icon (avoid geometrical anonymous opaque icons due to android guidelines).
 * Timer tile: add option to start or open timer.
-* Volumes tile: add option to open volume panel.
 * Remove sleep time tile.
 * Add scheduled restart of tiles.
 * Remove day night theme.
