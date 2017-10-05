@@ -7,6 +7,15 @@ The lock tile and the camera lock tile will prompt the user to enable the device
 
 Once the device administrator is enabled the lock tile can be used to securely lock the device and the camera lock tile to disable the cameras.
 
+**The device administrator can be activated and deactivated anytime to grant or revoke the device admin permission.**
+
+The lock tile and the camera lock tile settings layouts both provide a switch to reflect the current state (enabled or disabled) of the device administrator. 
+
+If the Device Administrator is disabled, tapping the switch opens the Android Device Administrator layout to ask to confirm.
+
+If the Device Administrator is enabled, tapping the switch disables it.
+
+
 **If the device administrator is disabled, the lock tile and the camera lock tile are not able to execute any action.**
 
 ***
