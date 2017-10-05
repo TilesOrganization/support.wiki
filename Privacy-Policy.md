@@ -1,12 +1,12 @@
 # Tiles' Privacy Policy
 
 ## BIND_DEVICE_ADMIN permission
-Required to use the lock tile to lock the device by using the Android Device Administration API. (https://developer.android.com/guide/topics/admin/device-admin.html)
+Required to use the **lock tile to securely lock the device** or the **camera lock to disable the cameras** by using the Android Device Administration API. (https://developer.android.com/guide/topics/admin/device-admin.html)
 
 android:permission="android.permission.BIND_DEVICE_ADMIN" (https://developer.android.com/reference/android/Manifest.permission.html#BIND_DEVICE_ADMIN)
 
-The lock tile prompts the user to enable the device admin application, if deactivated.
-Once users enable the device admin application, the lock tile can be used to lock the device.
+The lock tile and the camera lock tile will prompt the user to enable the device administartor if deactivated.
+Once the device administrator is enabled the lock tile can be used to securely lock the device and the camera lock tile to lock the camera.
 If users do not enable the device admin app, it remains on the device, but in an inactive state and the lock tile won't execute any action.
 
 **Prompt:** To allow the tile to lock the device, please open settings and activate it as device administrator.
