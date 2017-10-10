@@ -185,9 +185,6 @@ Lock the orientation of the device: 0°, 90°, 180°, 270°. To change and lock 
 Show a dialog to power off, reboot, reboot recovery, reboot bootloader. 
 To show the system power dialog, the accessibility service must be enabled.
     
-## Power Dialog Accessibility Tile
-Show the Android system power dialog to power off or restart the device. The accessibility service must be enabled.
-    
 ## Recents Screen Tile
 Show the recents screen, a system-level UI that lists recently accessed activities and tasks. The accessibility service must be enabled.
     
