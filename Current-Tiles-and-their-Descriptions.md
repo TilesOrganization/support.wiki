@@ -1,4 +1,6 @@
-`As of August 2nd, 2017, this is based off of the English tiles description strings file that was last updated 23 days ago.`
+
+## Activity Tile
+Up to five tiles to start any hidden activity of any application.
 
 ## Adaptive Brightness Tile
 Automatically change the brightness of the screen to the light around you, when enabled. The brightness level can still be adjusted while adaptive brightness is on.
@@ -32,11 +34,16 @@ Device will never go to sleep as long as it's plugged into a power source.
 
 Show a persistent notification with details about the battery of the device: percentage, charging and discharging state, health, temperature, voltage and technology. The label and the icon of the tile display the percentage of the battery when the notification is active.
     
+## Battery details Tile
+Show a persistent notification with details about the battery of the device: percentage, charging and discharging state, health, temperature, voltage and technology. The label and the icon of the tile display the percentage of the battery when the notification is active.
+
+
 ## Battery Saver Tile
 Turn battery saver on and off. While battery saver is on, performance is reduced and location services and background data are turned off.
 
 `Write secure settings` permission is required to use this tile.
     
+
 ## Bluetooth Tile
 Turn bluetooth on or off, or open bluetooth settings.
     
@@ -62,6 +69,9 @@ Choose a contact's number to quickly dial or launch the phone app. The action is
     
 ## Camera Tile
 Launch the camera app in photo or video mode. The action is compatible with third-party apps that can receive the Android default broadcast to launch the camera in photo and video mode.
+
+## Camera lock Tile
+Prevent use of all device cameras. Device administrator must be activated.
     
 ## Cellular Data Tile
 
@@ -74,6 +84,9 @@ View the content of the latest clipping, to copy, to share, or to save with thir
     
 ## Contacts Tile
 Quickly access the details of the selected contact to call, text, edit, …
+
+## Counter Tile
+A simple counter.
     
 ## Data Roaming Tile
 Turn data roaming on or off. 
@@ -140,8 +153,10 @@ Launch any maps application, if installed, showing the current location of the d
 ## Media Volume Tile
 Change the mute state of the volume of audio streams for multimedia playback.
 
-Mono Audio Tile
+## Memory Tile
+Show a persistent notification with details about the memory of the device: available, used, threshold, low memory. The label of the tile displays the available memory of the device when the notification is active.
 
+## Mono Audio Tile
 Combine channels when playing audio.
     
 ## Monochromacy Tile
@@ -208,8 +223,10 @@ Change how long it takes for the device to go to sleep when inactive.
 
 `Modify system settings` is required to use this tile. 
 
-## Storage Tile
+## Stopwatch Tile
+Show a dialog with a stopwatch.
 
+## Storage Tile
 Open storage settings or launch Android's built-in file manager to explore the storage of the device.
 
 ## Street View Tile
@@ -223,7 +240,7 @@ Turn sync on or off, or open sync settings.
 ## Text Tile
 Open a dialog to write anything, to copy, to share, or to save with third-party apps that can receive the Android default broadcast to share text.
     
-## Time Tile
+## Timer Tile
 Start a countdown timer. The action is compatible with third-party apps that can receive the Android default broadcast to start a countdown timer.
     
 ## Touch Sounds Tile
