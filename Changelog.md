@@ -1,3 +1,24 @@
+# **Version Name 2.0.2**
+Version Code 37 - _October 11 2017_
+* Add Camera lock tile.
+* Activities tile: expose all installed packages.
+* Immersive mode tile: reduce memory resources on Android Oreo devices.
+* Immersive mode tile: add option to stop on sleep.
+* Ringer mode tile: fix delay to update icon.
+* Ringer mode tile: add option to choose ringer mode to toggle.
+* Stopwatch tile: add option to keep device awake.
+* Text tile: add image button to quickly copy all content to clipboard.
+* Fix crash on boot on some devices.
+* Fix tiles not being updated on boot on some devices.
+* Tune some animations.
+* Bug and stability fixes.
+* Add Simplified Chinese localisation.
+* Full Japanese localisation.
+* Initial support for Turkish localisations.
+* Update localisations.
+
+***
+
 # **Version Name 2.0.1**
 Version Code 36 - _September 28 2017_
 * Add Counter tile.
