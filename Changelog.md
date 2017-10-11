@@ -14,7 +14,7 @@ Version Code 37 - _October 11 2017_
 * Bug and stability fixes.
 * Add Simplified Chinese localisation.
 * Full Japanese localisation.
-* Initial support for Turkish localisations.
+* Initial support for Turkish localisation.
 * Update localisations.
 
 ***
