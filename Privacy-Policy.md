@@ -52,11 +52,11 @@ https://developer.android.com/reference/android/Manifest.permission.html#BIND_DE
 ## BIND_ACCESSIBILITY_SERVICE permission
 Required to use the **multiwindow tile to toggle multi-window** or the **power menu tile to show the system power dialog** or **the recents screen tile to show the recents screen** by using the Android Accessibility Service. (https://developer.android.com/guide/topics/ui/accessibility/services.html)
 
-The multiwindow tile, the power tile and the recents screen tile will prompt the user to enable the Accessibility Service, if deactivated.
+The multiwindow tile, the power tile and the recents screen tile will prompt the user to enable the Accessibility Service, if disabled.
 
 Once the Accessibility Service is enabled the multiwindow tile can be used to toggle multi-window, the power tile to show the system power dialog and the recents screen tile to show the recents screen.
 
-**The Accessibility Service can be activated or deactivated anytime to grant or revoke the Accessibility Service permission.**
+**The Accessibility Service can be enabled or disabled anytime to grant or revoke the Accessibility Service permission.**
 
 The multiwindow tile, the power tile and the recents screen tile settings layouts provide a switch to reflect the current state (enabled or disabled) of the Accessibility Service. 
 
@@ -81,7 +81,7 @@ If the Accessibility Service is enabled, tapping the switch opens the Android Ac
 ### Power tile
 **Prompt:** To allow the tile to show system power dialog, please open settings and enable accessibility service.
 
-**Accessibility Service enabled state summary:** Enabled. The tile is allowed to show system power dialog
+**Accessibility Service enabled state summary:** Enabled. The tile is allowed to show system power dialog.
 
 **Accessibility Service disabled state summary:** Disabled. The tile is not allowed to show system power dialog.
 
@@ -90,9 +90,9 @@ If the Accessibility Service is enabled, tapping the switch opens the Android Ac
 ### Recents screen tile
 **Prompt:** To allow the tile to show system power dialog, please open settings and enable accessibility service.
 
-**Accessibility Service enabled state summary:** Enabled. The tile is allowed to show recents screen
+**Accessibility Service enabled state summary:** Enabled. The tile is allowed to show recents screen.
 
-**Accessibility Service disabled state summary:** Disabled. The tile is not allowed to show recents screen
+**Accessibility Service disabled state summary:** Disabled. The tile is not allowed to show recents screen.
 
 ***
 
