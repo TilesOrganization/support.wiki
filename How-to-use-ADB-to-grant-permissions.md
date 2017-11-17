@@ -45,7 +45,7 @@ Enter this command in a terminal session:
 ```
 adb shell dumpsys package com.rascarlo.quick.settings.tiles
 ```
-If you see **android.permission.WRITE_SECURE_SETTINGS: granted=true** in the install permissions list, you are done.
+If you see **android.permission.WRITE_SECURE_SETTINGS: granted=true** and/or **android.permission.DUMP: granted=true** in the install permissions list, you are done.
 
 ___
 
