@@ -27,7 +27,19 @@ Linux
 ![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_02_linux.png)
 
 ___
+**Grant DUMP permission**  
+Enter this command in a terminal session:
+```
+adb shell pm grant com.rascarlo.quick.settings.tiles android.permission.DUMP
+```
 
+_This is how the output should look like:_
+
+Linux
+
+![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_03_linux.png)
+
+___
 **Check for granted permissions**  
 Enter this command in a terminal session:
 ```
