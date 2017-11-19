@@ -6,6 +6,7 @@ Version Code 39 - _November 19 2017_
 * Themes: add Deep Orange, Deep Purple, Red, Teal themes (Light, Dark and Black).
 * Localisations: update string resources.
 * Settings: add links to wiki pages.
+* Target SDK 27, Android 8.1.
 
 ***
 
