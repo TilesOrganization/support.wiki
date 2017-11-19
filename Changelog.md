@@ -9,6 +9,12 @@ Version Code 38 - _November 19 2017_
 
 ***
 
+# **Version Name 2.0.2.1**
+Version Code 38 - _November 27 2017_
+* Bug fix.
+
+***
+
 # **Version Name 2.0.2**
 Version Code 37 - _October 11 2017_
 * Add Camera lock tile.
