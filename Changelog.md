@@ -1,3 +1,14 @@
+# **Version Name 2.0.3**
+Version Code 38 - _November 19 2017_
+* Add option to star tiles.
+* Add Network traffic tile.
+* Add Restart active tiles tile.
+* Themes: add Deep Orange, Deep Purple, Red, Teal themes (Light, Dark and Black).
+* Localisations: update string resources.
+* Settings: add links to wiki pages.
+
+***
+
 # **Version Name 2.0.2**
 Version Code 37 - _October 11 2017_
 * Add Camera lock tile.
