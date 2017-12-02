@@ -46,7 +46,7 @@ Open Tiles again and find the new invert colors tile.
 
 ______
 
-### How to enable the **mono audio** tile
+### How to enable the **mono audio** tile (only on devices with superuser privileges)
 * Close Tiles.
 * Open accessibility settings.
 * Scroll down to _Audio & on-screen text_.
@@ -77,7 +77,7 @@ Open Tiles again and find the new monochromacy tile.
 
 ___
 
-### How to enable the **notification light** tile
+### How to enable the **notification light** tile (only on devices with superuser privileges)
 * Close Tiles.
 * Open display settings.
 * Find pulse notification light or use the built-in android settings search.
