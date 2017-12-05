@@ -1,3 +1,18 @@
+# **Version Name 2.0.4**
+Version Code 40 - _December 5 2017_
+* Add Always on tile [*].
+* Add Dice tile.
+* Add Double-tap to check tile [*].
+* Add Lift to check tile [*].
+* Add Notification log tile.
+* Clipboard dialog: add action to delete clipboard.
+* Awareness: improve APIs call for Maps, Street View and Weather dialogs. 
+* Reminder: fix crash on edit reminder with empty label field.
+* Update localisations.
+* Update build tools and support libraries.
+
+***
+
 # **Version Name 2.0.3**
 Version Code 39 - _November 19 2017_
 * Add option to star tiles.
