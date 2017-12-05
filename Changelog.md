@@ -5,9 +5,9 @@ Version Code 40 - _December 5 2017_
 * Add Double-tap to check tile [*].
 * Add Lift to check tile [*].
 * Add Notification log tile.
-* Clipboard dialog: add action to delete clipboard.
-* Awareness: improve APIs call for Maps, Street View and Weather dialogs. 
-* Reminder: fix crash on edit reminder with empty label field.
+* Clipboard dialog: add action to delete clipboard content.
+* Awareness: improve APIs calls for Maps, Street View and Weather dialogs. 
+* Reminder: fix crash while editing reminder with empty label field.
 * Update localisations.
 * Update build tools and support libraries.
 
