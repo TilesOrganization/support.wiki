@@ -98,7 +98,7 @@ Enter the following command and hit ENTER:
 
 Enter the following command and hit ENTER:
 
-`.\adb shell pm grant com.rascarlo.granular.immersive.mode android.permission.WRITE_SECURE_SETTINGS`
+`.\adb shell pm grant com.rascarlo.quick.settings.tiles android.permission.WRITE_SECURE_SETTINGS`
 
 ![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_windows10/adb_process_07_windows10.png)
 
