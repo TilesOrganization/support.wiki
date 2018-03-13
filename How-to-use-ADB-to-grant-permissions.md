@@ -67,6 +67,7 @@ If you see **android.permission.WRITE_SECURE_SETTINGS: granted=true** and/or **a
 ### Windows 10
 
 _Screenshots taken on a virtulabox with Windows 10._
+
 Use the file manager to navigate to the folder where the zip package has been downloaded.
 
 ![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_windows10/adb_process_01_windows10.png)
