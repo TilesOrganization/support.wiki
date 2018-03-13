@@ -102,6 +102,10 @@ Enter the following command and hit ENTER:
 
 ![](https://github.com/TilesOrganization/support/blob/master/adb_process/adb_process_windows10/adb_process_07_windows10.png)
 
+To grant DUMP permission, enter the following command and hit ENTER:
+
+`.\adb shell pm grant com.rascarlo.quick.settings.tiles android.permission.DUMP`
+
 ___
 
 **Official SDK Platform Tools**  is available for Windows, Mac and Linux [here](https://developer.android.com/studio/releases/platform-tools.html)
