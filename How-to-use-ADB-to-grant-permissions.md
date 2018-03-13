@@ -4,9 +4,9 @@ Extract the downloaded zip package.
 
 Follow the steps for your OS:
 
-* [Linux](https://github.com/TilesOrganization/support/wiki/How-to-use-ADB-to-grant-permissions/_edit#linux)
+* [Linux](https://github.com/TilesOrganization/support/wiki/How-to-use-ADB-to-grant-permissions/#linux)
 
-* [Windows 10](https://github.com/TilesOrganization/support/wiki/How-to-use-ADB-to-grant-permissions/_edit#windows-10)
+* [Windows 10](https://github.com/TilesOrganization/support/wiki/How-to-use-ADB-to-grant-permissions/#windows-10)
 
 
 ***
