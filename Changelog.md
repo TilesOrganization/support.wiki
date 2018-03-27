@@ -1,3 +1,19 @@
+# **Version Name 2.0.5**
+Version Code 41 - _March 27 2018_
+* Major performance improvements.
+* Battery details tile: hook a shared preference change listener to change options at runtime.
+* Ringer mode: new drawable and animation.
+* Ringer mode: fix vibrate not being disabled on some devices.
+* Ringer mode tile: action change ringer mode, change order to normal - priorities - vibrate.
+* Cellular data tile: use su command to turn data on/off.
+* Alarm tile: use off drawable if no alarm is set, use state inactive if not alarm is set.
+* Add Norwegian localisation. 
+* Add Polish localisation.
+* Update localisations.
+* Update build tools and support libraries.
+
+***
+
 # **Version Name 2.0.4**
 Version Code 40 - _December 5 2017_
 * Add Always on tile [*].
