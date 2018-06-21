@@ -1,3 +1,14 @@
+# **Version Name 2.0.6**
+Version Code 43 - _June 21 2018_
+* Performance and stability improvements.
+* Minor UI/UX tunings.
+* Tune some animations.
+* Add Czech localisation. 
+* Update localisations.
+* Update build tools and support libraries.
+
+***
+
 # **Version Name 2.0.5**
 Version Code 41 - _March 27 2018_
 * Major performance improvements.
