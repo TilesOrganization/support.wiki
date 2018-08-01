@@ -32,7 +32,7 @@ If the Device Administrator is enabled, tapping the switch disables it.
 ### Camera lock tile
 **Prompt:** To allow the tile to lock the camera, please open settings and activate it as Device Administrator.
 
-**Device Administrator activated state summary:** Activated. The tile is not allowed to lock the camera.
+**Device Administrator activated state summary:** Activated. The tile is allowed to lock the camera.
 
 **Device Administrator deactivate state summary:** Deactivated. The tile is not allowed to lock the camera.
 
