@@ -1,5 +1,5 @@
 # **Version Name 2.0.7**
-Version Code 43 - _July 6 2018_
+Version Code 44 - _July 6 2018_
 * Performance and stability improvements.
 * Minor UI/UX tunings.
 * Update localisations.
