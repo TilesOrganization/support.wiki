@@ -1,3 +1,13 @@
+# **Version Name 2.0.8**
+Version Code 45 - _December 11 2018_
+* Activity tiles: add option for custom label.
+* Performance and stability improvements.
+* Minor UI/UX tunings.
+* Update localisations.
+* Update build tools and support libraries.
+
+***
+
 # **Version Name 2.0.7**
 Version Code 44 - _August 6 2018_
 * Performance and stability improvements.
