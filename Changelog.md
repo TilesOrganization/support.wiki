@@ -1,3 +1,15 @@
+# **Version Name 2.0.9**
+Version Code 46 - _June 5 2019_
+* Activity tiles: fix crash on some devices (samsung mostly ...).
+* Input method tile: add write secure settings dependency to show input method picker while   the app is not in the foregroung.
+* Performance and stability improvements.
+* Minor UI/UX tunings.
+* Update localisations.
+* Update build tools and support libraries.
+
+
+***
+
 # **Version Name 2.0.8**
 Version Code 45 - _December 11 2018_
 * Activity tiles: add option for custom label.
