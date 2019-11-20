@@ -211,9 +211,8 @@ Set the ringer mode of the device: normal, vibrate or Do Not Disturb.
     
 
 ## Screenshot Tile
-Take a screenshot of the device. 
-`Write external storage` permission is required to use this tile.
-    
+Take a screenshot of the device.
+Write external storage permission is required to use this tile. The accessibility service must be enabled on devices running Android Pie (API 28) and up without superuser privileges.    
 
 ## Settings Shortcuts Tile
 Open Android's hidden or hard-to-find settings.
@@ -226,7 +225,7 @@ Choose and set shortcuts to perform specific actions within any application that
 
 ## Sleep Tile
 Put the device to sleep.
-    
+The accessibility service must be enabled on devices running Android Pie (API 28) and up without superuser privileges.    
 
 ## Sleep Time Tile
 Take a look at the time the device has spent sleeping, with details about the capacity of the battery and the charging state.
