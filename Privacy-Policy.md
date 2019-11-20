@@ -50,22 +50,22 @@ https://developer.android.com/reference/android/Manifest.permission.html#BIND_DE
 
 
 ## BIND_ACCESSIBILITY_SERVICE permission
-Required to use the **multiwindow tile to toggle multi-window** or the **power menu tile to show the system power dialog** or **the recents screen tile to show the recents screen** by using the Android Accessibility Service. (https://developer.android.com/guide/topics/ui/accessibility/services.html)
+Required to use the **multiwindow tile to toggle multi-window** or the **power menu tile to show the system power dialog** or **the recents screen tile to show the recents screen** or the **screenshot tile to take a screenshot** or the *sleep tile to put the device to sleep* by using the Android Accessibility Service. (https://developer.android.com/guide/topics/ui/accessibility/services.html)
 
-The multiwindow tile, the power tile and the recents screen tile will prompt the user to enable the Accessibility Service, if disabled.
+The multiwindow tile, the power tile, the recents screen tile, the screenshot tile and the sleep tile will prompt the user to enable the Accessibility Service, if disabled.
 
-Once the Accessibility Service is enabled the multiwindow tile can be used to toggle multi-window, the power tile to show the system power dialog and the recents screen tile to show the recents screen.
+Once the Accessibility Service is enabled the multiwindow tile can be used to toggle multi-window, the power tile to show the system power dialog, the recents screen tile to show the recents screen, the screenshot tile to take a screenshot, the sleep tile to put the device to sleep.
 
 **The Accessibility Service can be enabled or disabled anytime to grant or revoke the Accessibility Service permission.**
 
-The multiwindow tile, the power tile and the recents screen tile settings layouts provide a switch to reflect the current state (enabled or disabled) of the Accessibility Service. 
+The multiwindow tile, the power tile and the recents screen tile, the screenshot tile and the sleep tile settings layouts provide a switch to reflect the current state (enabled or disabled) of the Accessibility Service. 
 
 If the Accessibility Service is disabled, tapping the switch opens the Android Accessibility Service layout to ask to confirm.
 
 If the Accessibility Service is enabled, tapping the switch opens the Android Accessibility Service layout to ask to confirm.
 
 
-**If the Accessibility Service is disabled, the multiwindow tile, the power tile and the recents screen tile are not able to execute any action.**
+**If the Accessibility Service is disabled, the multiwindow tile, the power tile, the recents screen tile, the screenshot tile and the sleep tile are not able to execute any action.**
 
 ***
 
@@ -93,6 +93,24 @@ If the Accessibility Service is enabled, tapping the switch opens the Android Ac
 **Accessibility Service enabled state summary:** Enabled. The tile is allowed to show recents screen.
 
 **Accessibility Service disabled state summary:** Disabled. The tile is not allowed to show recents screen.
+
+***
+
+### Screenshot tile
+**Prompt:** To allow the tile to take a screenshot, please open settings and enable accessibility service.
+
+**Accessibility Service enabled state summary:** Enabled. The tile is allowed to take a screenshot.
+
+**Accessibility Service disabled state summary:** Disabled. The tile is not allowed to take a screenshot.
+
+***
+
+### Sleep tile
+**Prompt:** To allow the tile to put the device to sleep, please open settings and enable accessibility service.
+
+**Accessibility Service enabled state summary:** Enabled. The tile is allowed to put the device to sleep.
+
+**Accessibility Service disabled state summary:** Disabled. The tile is not allowed to put the device to sleep.
 
 ***
 
