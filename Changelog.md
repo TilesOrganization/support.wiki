@@ -1,6 +1,6 @@
 # **Version Name 2.1**
 Version Code 47 - _November 20 2019_
-* Target Android P (API 29).
+* Target Android Q (API 29).
 * Add battery settings tile (Feature request).
 * Screenshot tile: add option to use accessibility service to take screenshot (API 29 and up) (Feature request).
 * Sleep tile: add option to use accessibility service to put the device to sleep (API 29 and up) (Feature request).
