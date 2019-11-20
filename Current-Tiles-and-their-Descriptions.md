@@ -33,15 +33,15 @@ Device will never go to sleep as long as it's plugged into a power source.
 
 ## Battery Details Tile
 Show a persistent notification with details about the battery of the device: percentage, charging and discharging state, health, temperature, voltage and technology. The label and the icon of the tile display the percentage of the battery when the notification is active.
-    
-
-## Battery details Tile
-Show a persistent notification with details about the battery of the device: percentage, charging and discharging state, health, temperature, voltage and technology. The label and the icon of the tile display the percentage of the battery when the notification is active.
 
 
 ## Battery Saver Tile
 Turn battery saver on and off. While battery saver is on, performance is reduced and location services and background data are turned off.
 `Write secure settings` permission is required to use this tile.
+
+
+## Battery Settings Tile
+Open Android power usage summary.
     
 
 ## Bluetooth Tile
