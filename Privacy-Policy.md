@@ -99,9 +99,9 @@ If the Accessibility Service is enabled, tapping the switch opens the Android Ac
 ### Screenshot tile
 **Prompt:** To allow the tile to take a screenshot, please open settings and enable accessibility service.
 
-**Accessibility Service enabled state summary:** Enabled. The tile is allowed to take a screenshot.
+**Accessibility Service enabled state summary:** Enabled. The tile is allowed to take screenshot.
 
-**Accessibility Service disabled state summary:** Disabled. The tile is not allowed to take a screenshot.
+**Accessibility Service disabled state summary:** Disabled. The tile is not allowed to take screenshot.
 
 ***
 
