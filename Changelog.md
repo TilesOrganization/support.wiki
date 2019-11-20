@@ -1,3 +1,21 @@
+# **Version Name 2.1**
+Version Code 47 - _November 20 2019_
+* Target Android P (API 29).
+* Add battery settings tile (Feature request).
+* Screenshot tile: add option to use accessibility service to take screenshot (API 29 and up) (Feature request).
+* Sleep tile: add option to use accessibility service to put the device to sleep (API 29 and up) (Feature request).
+* Change battery saving tile drawable (Feature request).
+* Change state for some tiles: use state active/inactive only for tiles that reflect on/off states. Use state inactive for every other tiles (Feature request).
+* Add turkish localisation.
+* Performance and stability improvements.
+* Minor UI/UX tunings.
+* Minor changes for some drawables animations.
+* Update localisations.
+* Update build tools and support libraries.
+
+
+***
+
 # **Version Name 2.0.9**
 Version Code 46 - _June 5 2019_
 * Activity tiles: fix crash on some devices (samsung mostly ...).
