@@ -2,8 +2,8 @@
 Version Code 47 - _November 20 2019_
 * Target Android Q (API 29).
 * Add battery settings tile (Feature request).
-* Screenshot tile: add option to use accessibility service to take screenshot (API 29 and up) (Feature request).
-* Sleep tile: add option to use accessibility service to put the device to sleep (API 29 and up) (Feature request).
+* Screenshot tile: add option to use accessibility service to take screenshot (API 28 and up) (Feature request).
+* Sleep tile: add option to use accessibility service to put the device to sleep (API 28 and up) (Feature request).
 * Change battery saving tile drawable (Feature request).
 * Change state for some tiles: use state active/inactive only for tiles that reflect on/off states. Use state inactive for every other tiles (Feature request).
 * Add turkish localisation.
