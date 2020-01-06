@@ -54,7 +54,7 @@ Set three different levels (high, medium, & low) of brightness to cycle through.
    
 
 ## Caffeine Tile
-Keep the device awake overriding the sleep timeout setting. To let the device go back to sleep, stop the service or turn the screen off.
+Keep the device awake overriding the sleep timeout setting. To let the device go back to sleep, stop the service or turn the screen off. **If you experience crashes, please whitelist Tiles from battery optimization.**
  
 
 ## Calculator Tile
