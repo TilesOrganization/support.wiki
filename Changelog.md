@@ -1,5 +1,5 @@
 # **Version Name 2.1.1**
-Version Code 87 - _january 23 2020_
+Version Code 48 - _January 23 2020_
 * Camera Lock tile: disable on device running Android P+ (deprecated by Google https://developers.google.com/android/work/device-admin-deprecation).
 * StreetView and Maps tiles: add support for background location (android Q+).
 * Remove weather tile (deprecated by google https://developers.google.com/awareness/android-api/snapshot-api-overview).
