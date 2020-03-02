@@ -1,3 +1,18 @@
+# **Version Name 2.1.2**
+Version Code 49 - _March 2 2020_
+* Add Dark Theme Tile.
+* Caffeine tile rewrite.
+* Caffeine tile: add timeout option.
+* Volumes tile dialog: add action to streams drawables to mute/unmute.
+* Volumes tile dialog: add minus and plus drawable to lower/raise streams.
+* Minor UI/UX tweaks.
+* Performance and stability improvements.
+* Initial Bengali localisation.
+* Update localisations.
+
+
+***
+
 # **Version Name 2.1.1**
 Version Code 48 - _January 23 2020_
 * Camera Lock tile: disable on device running Android P+ (deprecated by Google https://developers.google.com/android/work/device-admin-deprecation).
