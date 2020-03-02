@@ -1,6 +1,6 @@
 # **Version Name 2.1.2**
 Version Code 49 - _March 2 2020_
-* Add Dark Theme Tile.
+* Add Dark Theme Tile (Android Q and +).
 * Caffeine tile rewrite.
 * Caffeine tile: add timeout option.
 * Volumes tile dialog: add action to streams drawables to mute/unmute.
