@@ -5,6 +5,7 @@ Version Code 49 - _March 2 2020_
 * Caffeine tile: add timeout option.
 * Volumes tile dialog: add action to streams drawables to mute/unmute.
 * Volumes tile dialog: add minus and plus drawable to lower/raise streams.
+* Add option to choose tile on/off state drawables.
 * Minor UI/UX tweaks.
 * Performance and stability improvements.
 * Initial Bengali localisation.
