@@ -1,3 +1,13 @@
+# **Version Name 2.1.3**
+Version Code 50 - _March 9 2020_
+* Caffeine tile rewrite (this should work on all devices, gotta love Android fragmentation mess).
+* Minor UI/UX tweaks.
+* Performance and stability improvements.
+* Update localisations.
+
+
+***
+
 # **Version Name 2.1.2**
 Version Code 49 - _March 2 2020_
 * Add Dark Theme Tile (Android Q and +).
