@@ -1,6 +1,6 @@
 # **Version Name 2.1.4**
 Version Code 51 - _March 10 2020_
-* Hot fix for app rashing on some devices (mostly Samsung...)
+* Hot fix for app crashing on some devices (mostly Samsung...)
 
 
 ***
