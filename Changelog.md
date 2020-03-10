@@ -1,3 +1,10 @@
+# **Version Name 2.1.4**
+Version Code 51 - _March 10 2020_
+* Hot fix for app rashing on some devices (mostly Samsung...)
+
+
+***
+
 # **Version Name 2.1.3**
 Version Code 50 - _March 9 2020_
 * Caffeine tile rewrite (this should work on all devices, gotta love Android fragmentation mess).
