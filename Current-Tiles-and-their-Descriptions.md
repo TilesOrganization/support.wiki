@@ -154,9 +154,6 @@ Lock the orientation of the device: 0°, 90°, 180°, 270°. To change and lock 
 # Power
 Show a dialog to power off, reboot, reboot recovery, reboot bootloader. To show the system power dialog, the accessibility service must be enabled.
 
-# Power dialog accessibility
-Show the android system power dialog to power off or restart the device. The accessibility service must be enabled.
-
 # Private DNS
 Change the dns server for all data and wi-fi connections.
 
