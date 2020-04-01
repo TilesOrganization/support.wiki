@@ -87,3 +87,16 @@ Such action is required to be sure that the setting is properly written and stor
 _If such setting can't be found, notification light is not supported._
 
 Open Tiles again and find the new notification light tile.
+
+___
+
+### How to enable the **private DNS** tile
+* Close Tiles.
+* Open network settings.
+* Find private DNS or use the built-in android settings search.
+* Choose any private DNS mode (automatic, private DNS custom provider hostname) and restore your previous DNS mode.
+Such action is required to be sure that the setting is properly written and stored in the android frameworks settings provider.
+
+_If such setting can't be found, private DNS is not supported._
+
+Open Tiles again and find the new notification light tile.
