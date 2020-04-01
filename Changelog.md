@@ -1,3 +1,18 @@
+# **Version Name 2.1.5**
+Version Code 52 - _April 01 2020_
+* UI/UX edits.
+* Activity tiles: add option to choose custom drawable.
+* Application tiles: add option to choose custom drawable.
+* Contact tiles: add option to choose custom drawable.
+* Shortcut tiles: add option to choose custom drawable.
+* Add private DNS tile.
+* Faster app loading.
+* Major performance improvements.
+* Bug fixes.
+
+
+***
+
 # **Version Name 2.1.4**
 Version Code 51 - _March 10 2020_
 * Hot fix for app crashing on some devices (mostly Samsung...)
