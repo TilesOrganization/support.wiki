@@ -1,3 +1,12 @@
+# **Version Name 2.1.6**
+Version Code 53 - _June 04 2020_
+* Stability fixes.
+* Update Polish localisation.
+* Major performance improvements.
+* Bug fixes.
+
+***
+
 # **Version Name 2.1.5**
 Version Code 52 - _April 01 2020_
 * UI/UX edits.
