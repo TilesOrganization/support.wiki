@@ -1,6 +1,6 @@
 # **Version Name 2.1.7**
 Version Code 54 - _June 15 2020_
-* Bug and Stability fixes.
+* Bug and stability fixes.
 * Update localisations.
 * Update libraries.
 
