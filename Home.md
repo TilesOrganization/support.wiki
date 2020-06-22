@@ -6,6 +6,7 @@ ___
 
 _Need help? Contact me:_
 
+* [Matrix room](https://matrix.to/#/!fndwNteRJRWOXmTtRu:matrix.org)
 * [Telegram Group](https://t.me/joinchat/GXFZBUP9nRbktaGF7VbC2Q)
 * [Gmail](rascarlo@gmail.com)
 * [IRC](http://webchat.freenode.net/?channels=#tiles)  
